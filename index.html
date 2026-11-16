@@ -125,6 +125,7 @@
 
   .book.photon{--spine:#6EE7D8;}
   .book.garage{--spine:#ffc933;}
+  .book.kvis{--spine:#B58CFF;}
   .book.done{--spine:var(--bio); opacity:.92;}
   .book .also{font-size:11.5px; color:var(--gold); background:rgba(232,185,62,.1); border:1px dashed rgba(232,185,62,.35); border-radius:8px; padding:6px 9px; margin:-4px 0 14px; line-height:1.4;}
   .book .ribbon{position:absolute; top:12px; right:28px; font-size:9px; color:var(--ok); background:rgba(90,209,138,.12); border:1px solid rgba(90,209,138,.4); border-radius:10px; padding:3px 8px;}
@@ -203,7 +204,7 @@
 
     <div class="nameplate stamp">⚓ Logbook Collection</div>
     <h1>J.J.'s Sketchbooks</h1>
-    <div class="sub">Six logbooks. One ship. Same universe.</div>
+    <div class="sub">Seven logbooks. One ship. Same universe.</div>
     <p>Every deck of this ship teaches you something different — but it's all connected. Pick a logbook and start exploring. 👇</p>
   </div>
 
@@ -308,6 +309,20 @@
       <div class="also">🔁 Same ideas are also in Photon Sketchbook and Exam Sketches. Practise them again!</div>
       <a class="go" data-book="garage" href="https://jjbuggaragesketchbook.vercel.app/">Open Logbook →</a>
     </div>
+
+    <div class="book kvis">
+      <div class="icon">🔍</div>
+      <h2>KVIS Passage Detective</h2>
+      <div class="tagline">KVIS SKILLS TRAINER</div>
+      <p>Long exam story? Slice it into chunks, circle the numbers, box the sneaky rules and tick every question. Train the reading skills for the KVIS exam in 2028.</p>
+      <div class="stats">
+        <span>🏝️ Noodle Island</span>
+        <span>✂️ 4 Moves</span>
+        <span>🎚️ 2 Levels open</span>
+      </div>
+      <div class="also">🔁 Maths and science ideas for KVIS are on Bug Garage's KVIS floor. Skills here, knowledge there!</div>
+      <a class="go" data-book="kvis" href="https://jjkvissketchbook.vercel.app/">Open Logbook →</a>
+    </div>
   </div>
 
   <div class="bridge">
@@ -321,6 +336,7 @@
       <div class="row"><span class="arrow">🧠</span><span>Same rules. Different scale. Learn it small, spot it big.</span></div>
       <div class="row"><span class="arrow">🎨</span><span>Then <b>draw it yourself</b> in the Thematic Sketchbook — the Titanic floats for the exact same reason a rubber duck does.</span></div>
       <div class="row"><span class="arrow">🚗</span><span>Then <b>Bug Garage</b> keeps it all in one place: one car, one XP bar, a floor for every exam.</span></div>
+      <div class="row"><span class="arrow">🔍</span><span>Then <b>KVIS Passage Detective</b> trains the skill of finding the numbers and sneaky rules hiding in a long story.</span></div>
       <div class="row"><span class="arrow">📝</span><span>Finally, <b>Exam Sketches</b> turns it all into drawings and answers you can do on exam day.</span></div>
     </div>
   </div>
@@ -352,7 +368,8 @@
     chem:{n:'Chem Lab',i:'⚗️',c:'#D9724B',u:'https://jjchemlabsketchbook.vercel.app/'},
     exam:{n:'Exam Sketches',i:'📝',c:'#4FA3D9',u:'https://jjexamsketches.vercel.app/'},
     photon:{n:'Photon Science',i:'💡',c:'#6EE7D8',u:'https://jjphotonsciencesketchbook.vercel.app/'},
-    garage:{n:'Bug Garage',i:'🚗',c:'#ffc933',u:'https://jjbuggaragesketchbook.vercel.app/'}
+    garage:{n:'Bug Garage',i:'🚗',c:'#ffc933',u:'https://jjbuggaragesketchbook.vercel.app/'},
+    kvis:{n:'KVIS Detective',i:'🔍',c:'#B58CFF',u:'https://jjkvissketchbook.vercel.app/'}
   };
   var NAMES={science:'Science Quest'};
   var KEY='jjHubVoyageLog', mem={};
