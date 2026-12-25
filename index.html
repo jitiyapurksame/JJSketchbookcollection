@@ -204,7 +204,7 @@
 
     <div class="nameplate stamp">⚓ Logbook Collection</div>
     <h1>J.J.'s Sketchbooks</h1>
-    <div class="sub">Seven logbooks. One ship. Same universe.</div>
+    <div class="sub">Six logbooks. One ship. Same universe.</div>
     <p>Every deck of this ship teaches you something different — but it's all connected. Pick a logbook and start exploring. 👇</p>
   </div>
 
@@ -240,20 +240,6 @@
         <span>⭐ 80 Concepts</span>
       </div>
       <a class="go" data-book="astro" href="https://astrosketchbook.vercel.app/">Open Logbook →</a>
-    </div>
-
-    <div class="book thematic">
-      <div class="icon">🎨</div>
-      <h2>Thematic Sketchbook</h2>
-      <div class="tagline">DRAW &amp; DISCOVER</div>
-      <p>Grab your pencil. Sketch the Titanic, Mario physics, ocean currents, kitchen chemistry, pigeons, Beetles, a haunted arcade and a UFO tower — every drawing unlocks the science behind it.</p>
-      <div class="stats">
-        <span>📚 8 Mini-Books</span>
-        <span>🖍️ 68 Pages</span>
-        <span>🔗 18 Connection Maps</span>
-        <span>🧠 16 Thinking Labs</span>
-      </div>
-      <a class="go" data-book="thematic" href="https://jjthematicsketchbook.vercel.app/">Open Logbook →</a>
     </div>
 
     <div class="book chem">
@@ -334,7 +320,7 @@
       <div class="row"><span class="arrow">🧲</span><span>Science Quest teaches the <b>force</b> that pulls a dropped pencil down.</span></div>
       <div class="row"><span class="arrow">➡️</span><span>Astro Sketchbook shows <b>gravity</b> holding entire galaxies together.</span></div>
       <div class="row"><span class="arrow">🧠</span><span>Same rules. Different scale. Learn it small, spot it big.</span></div>
-      <div class="row"><span class="arrow">🎨</span><span>Then <b>draw it yourself</b> in the Thematic Sketchbook — the Titanic floats for the exact same reason a rubber duck does.</span></div>
+      <div class="row"><span class="arrow">🎨</span><span>You <b>drew it yourself</b> in the Thematic Sketchbook: a 🚢 ship and a 🦆 duck float for the same reason. ✅</span></div>
       <div class="row"><span class="arrow">🚗</span><span>Then <b>Bug Garage</b> keeps it all in one place: one car, one XP bar, a floor for every exam.</span></div>
       <div class="row"><span class="arrow">🔍</span><span>Then <b>KVIS Passage Detective</b> trains the skill of finding the numbers and sneaky rules hiding in a long story.</span></div>
       <div class="row"><span class="arrow">📝</span><span>Finally, <b>Exam Sketches</b> turns it all into drawings and answers you can do on exam day.</span></div>
@@ -352,6 +338,16 @@
       <p>5 worlds explored. 13 boss fights faced. Anchored safely in the harbour. Come back any time to revisit a deck.</p>
       <a class="go ghost" data-book="science" href="https://photonsciencesketchbooksaga.netlify.app">Revisit Logbook →</a>
     </div>
+    <div class="book thematic done">
+      <div class="ribbon stamp">✅ Voyage Complete</div>
+      <div class="icon">🎨</div>
+      <h2>Thematic Sketchbook</h2>
+      <div class="tagline">DRAW &amp; DISCOVER</div>
+      <p>You did it! 🎉 You drew your way to the science. 🖍️<br>
+      🚢 Titanic floats ➡️ 🦆 so does a duck. Same reason!<br>
+      🍳 Kitchen chemistry ➡️ ⚗️ more in Chem Lab.</p>
+      <a class="go ghost" data-book="thematic" href="https://jjthematicsketchbook.vercel.app/">Revisit Logbook →</a>
+    </div>
   </div>
 
   <div class="footer">
@@ -364,14 +360,13 @@
 (function(){
   var BOOKS={
     astro:{n:'Astro Sketchbook',i:'🔭',c:'#FF6FA5',u:'https://astrosketchbook.vercel.app/'},
-    thematic:{n:'Thematic Sketchbook',i:'🎨',c:'#E8B93E',u:'https://jjthematicsketchbook.vercel.app/'},
     chem:{n:'Chem Lab',i:'⚗️',c:'#D9724B',u:'https://jjchemlabsketchbook.vercel.app/'},
     exam:{n:'Exam Sketches',i:'📝',c:'#4FA3D9',u:'https://jjexamsketches.vercel.app/'},
     photon:{n:'Photon Science',i:'💡',c:'#6EE7D8',u:'https://jjphotonsciencesketchbook.vercel.app/'},
     garage:{n:'Bug Garage',i:'🚗',c:'#ffc933',u:'https://jjbuggaragesketchbook.vercel.app/'},
     kvis:{n:'KVIS Detective',i:'🔍',c:'#B58CFF',u:'https://jjkvissketchbook.vercel.app/'}
   };
-  var NAMES={science:'Science Quest'};
+  var NAMES={science:'Science Quest', thematic:'Thematic Sketchbook'};
   var KEY='jjHubVoyageLog', mem={};
   function load(){try{return JSON.parse(localStorage.getItem(KEY))||{};}catch(e){return mem;}}
   function save(d){mem=d;try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}}
